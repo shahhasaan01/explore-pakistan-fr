@@ -33,20 +33,7 @@ export default function Header({ lang, setLang, currentPage, setCurrentPage }) {
         </a>
 
         {/* Navigation Links */}
-        <nav className={`nav-links ${mobileOpen ? 'mobile-open' : ''}`} style={mobileOpen ? {
-          display: 'flex',
-          flexDirection: 'column',
-          position: 'absolute',
-          top: '70px',
-          left: '0',
-          width: '100%',
-          backgroundColor: '#FFFAF5',
-          borderBottom: '1px solid var(--color-border)',
-          padding: '1.5rem',
-          gap: '1rem',
-          boxShadow: 'var(--box-shadow-hover)',
-          zIndex: 999
-        } : {}} id="nav-menu">
+        <nav className={`nav-links ${mobileOpen ? 'mobile-open' : ''}`} id="nav-menu">
           <a
             href="#home"
             id="nav-home"
